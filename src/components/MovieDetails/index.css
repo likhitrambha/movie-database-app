@@ -1,0 +1,41 @@
+
+.movie-details-container {
+  padding: 20px;
+  color: white;
+  background-color: #000;
+  min-height: 100vh;
+}
+
+.movie-section {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.movie-poster {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.cast-heading {
+  margin-bottom: 20px;
+}
+
+.cast-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.cast-card {
+  background-color: #111827;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.cast-image {
+  width: 100%;
+  border-radius: 10px;
+}
